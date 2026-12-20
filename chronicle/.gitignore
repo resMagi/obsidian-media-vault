@@ -6,8 +6,6 @@
 !.obsidian/community-plugins.json
 !.obsidian/snippets/
 !.obsidian/snippets/**
-# Blacklist sensitive plugin data
-.obsidian/plugins/obsidian-media-db-plugin/data.json
 *-Conflict.json
 # OS
 .DS_Store
@@ -15,3 +13,6 @@ Thumbs.db
 .trash/
 # Sync conflicts
 *.sync-conflict-*
+
+# Backups written by update.sh
+.starter-backup/

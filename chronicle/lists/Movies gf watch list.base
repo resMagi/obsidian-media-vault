@@ -1,27 +1,20 @@
-formulas:
-  Untitled: ""
-properties:
-  note.cover:
-    displayName: cover
-  note.genre:
-    displayName: genres
 views:
   - type: cards
-    name: Watchlist
+    name: GF watchlist
     filters:
       and:
         - file.folder.startsWith("Media DB/movies")
-        - personalRating == 0
-        - watched == false
+        - watched != true
         - gf == true
+        - or:
+            - personalRating == 0
+            - personalRating.isEmpty()
     order:
-      - title
+      - englishTitle
       - director
-      - actors
       - year
       - genres
       - onlineRating
-    imageProperty: cover
-    imageAspectRatio: 1.55
     image: note.image
+    imageAspectRatio: 1.55
     cardSize: 250
